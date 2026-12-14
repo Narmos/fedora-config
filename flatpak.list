@@ -1,0 +1,9 @@
+# SYNTAXE
+#   {add|del}:packagename
+
+add:com.github.tchx84.Flatseal
+add:com.mattjakeman.ExtensionManager
+add:io.podman_desktop.PodmanDesktop
+add:it.mijorus.gearlever
+add:org.jdownloader.JDownloader
+add:org.onlyoffice.desktopeditors

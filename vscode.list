@@ -1,0 +1,16 @@
+# SYNTAXE
+#   {add|del}:extension_name
+
+# Langue FR
+add:ms-ceintl.vscode-language-pack-fr
+
+# Language
+add:ms-python.python
+
+# IA locale
+add:chakyiuli.local-autocomplete
+add:continue.continue
+
+# Thèmes de couleur
+add:eliverlara.andromeda
+add:thiagolciobittencourt.ubuntuvscode

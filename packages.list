@@ -1,0 +1,58 @@
+# SYNTAXE
+#   {add|del}:packagename
+
+# CLI
+add:7zip
+add:fastfetch
+add:git
+add:lm_sensors
+add:podman
+add:shellcheck-sarif
+add:wol
+
+# GUI
+add:filezilla
+add:gimp
+add:gparted
+add:inkscape
+add:keepassxc
+add:virt-viewer
+del:mediawriter
+
+# GUI - depuis dépôts tiers
+add:code
+
+# GNOME - applications
+add:dconf-editor
+add:deja-dup
+add:file-roller
+add:gnome-boxes
+add:gnome-connections
+add:gnome-tweaks
+add:ptyxis
+add:simple-scan
+del:gnome-calendar
+del:gnome-contacts
+del:gnome-maps
+del:gnome-terminal
+del:gnome-tour
+del:gnome-weather
+del:malcontent-control
+del:snapshot
+
+# GNOME - extensions
+add:gnome-shell-extension-appindicator
+add:gnome-shell-extension-dash-to-dock
+
+# Python
+add:nautilus-python
+add:python3-pip
+add:python3-tkinter
+
+# Codecs supplémentaires
+add:gstreamer1-plugins-bad-freeworld
+add:gstreamer1-plugins-ugly
+add:libdvdcss
+
+# Dépendance pour installer les extensions VS Code
+add:openssl3-libs
