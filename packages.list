@@ -43,6 +43,7 @@ del:snapshot
 # GNOME - extensions
 add:gnome-shell-extension-appindicator
 add:gnome-shell-extension-dash-to-dock
+add:gnome-shell-extension-caffeine
 
 # Python
 add:nautilus-python
